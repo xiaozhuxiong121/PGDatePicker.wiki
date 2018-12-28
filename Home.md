@@ -26,6 +26,25 @@ NSLog(@"dateComponents = %@", dateComponents);
 ```
 > 如果不设置```minimumDate```和```maximumDate```默认是无穷小和无穷大
 
+> 语言跟着手机系统语言走，默认有英文，中文，繁体中文，如果是模拟器的话，将模拟器的系统语言改成中文即显示中文
+
+设置弧度(目前还是不太好，待优化)
+```
+`datePicker.isHiddenWheels = false;`
+```
+
+设置循环滚动
+```
+datePicker.isCycleScroll = true;
+```
+设置时分间隔
+```
+//分间隔 默认时1
+@property (nonatomic) NSInteger minuteInterval;
+//秒间隔 默认时1
+@property (nonatomic) NSInteger secondInterval;
+```
+
 # 设置样式
 ```
 //设置线条的颜色
